@@ -1,0 +1,4 @@
+interface:
+  display_name: "私人减脂计划"
+  short_description: "根据身体数据作息饮食习惯生成可执行私人减脂饮食计划"
+  default_prompt: "Use $fat-loss-private-plan 帮我根据身体数据、作息和饮食偏好制定一个可持续的私人减脂计划。"
